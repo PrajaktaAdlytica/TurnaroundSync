@@ -1,3 +1,4 @@
+import { HomeTeam, TeamPage } from './Team';
 import React, { useState, useEffect, useLayoutEffect, useRef } from "react";
 import {
   ArrowRight,
@@ -927,6 +928,7 @@ function Footer() {
       title: "Company & knowledge",
       links: [
         ["About TurnaroundSync", "/company"],
+        ["Team", "/team/"],
         ["Why change", "/why-change"],
         ["Resources", "/resources"],
         ["Evaluation", "/results"],
@@ -2131,7 +2133,8 @@ export default function App() {
   const path = location.pathname.replace(/\/$/, "") || "/";
   let page;
   const p = products.find((p) => path === "/products/" + p.slug);
-  if (path === "/") page = <Home />;
+  if (path === "/") page = <><Home /><HomeTeam /></>;
+  else if (path === "/team") page = <TeamPage />;
   else if (p) page = <ProductPage p={p} />;
   else if (path === "/products")
     page = (
