@@ -69,3 +69,10 @@
 .portfolio-team .team-profile { grid-template-columns: 1fr; gap: 14px; }
 .portfolio-team .team-identity .team-role { font-size: 13px; }
 }
+
+.portfolio-team .portfolio-team-location { color:var(--team-accent); font-size:.75rem; text-transform:uppercase; letter-spacing:.11em; margin:0 0 .7rem; }
+.portfolio-team .team-profile { transition:background-color .23s ease,border-color .23s ease; }
+@media (hover:hover) and (pointer:fine) {
+  .portfolio-team .team-profile:hover { background:#f9f5e5; border-top-color:#9d7c36; }
+}
+@media (prefers-reduced-motion:reduce) { .portfolio-team .team-profile { transition:none; } }

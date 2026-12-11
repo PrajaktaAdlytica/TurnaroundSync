@@ -1057,7 +1057,7 @@ function Footer() {
 function Home() {
   return (
     <>
-      <VideoIntro />
+      {location.hash !== "#meet-the-team" && <VideoIntro />}
       <HomeHero />
       <Incident />
       <Evidence />

@@ -3,7 +3,7 @@ import { team } from './team-content';
 import './team.css';
 
 const teamUrl = '/team/';
-const disclosure = 'Team profiles and portraits are illustrative.';
+const disclosure = 'Fictional team profiles with generated portraits.';
 
 function Portrait({ person }) {
   return (
@@ -18,8 +18,8 @@ export function HomeTeam() {
     <section className="portfolio-team portfolio-team-home" id="meet-the-team" aria-labelledby="home-team-title">
       <div className="team-inner">
         <header className="team-intro">
-          <div><h2 id="home-team-title">{team.title}</h2><p>{team.intro}</p></div>
-          <a className="team-link" href={teamUrl}>Meet the team <span aria-hidden="true">↗</span></a>
+          <div><p className="portfolio-team-location">{team.place}</p><h2 id="home-team-title">{team.title}</h2><p>{team.intro}</p></div>
+          <a className="team-link" href={teamUrl}>View the Team page <span aria-hidden="true">↗</span></a>
         </header>
         <div className="team-roster">
           {team.people.map((person) => (
@@ -50,10 +50,10 @@ export function TeamPage() {
   }, []);
 
   return (
-    <section className="portfolio-team portfolio-team-page" aria-labelledby="team-page-title">
+    <section className="portfolio-team portfolio-team-page" id="team" aria-labelledby="team-page-title">
       <div className="team-inner">
         <header className="team-intro">
-          <div><h1 id="team-page-title">{team.title}</h1><p>{team.intro}</p></div>
+          <div><p className="portfolio-team-location">{team.place}</p><h1 id="team-page-title">{team.title}</h1><p>{team.intro}</p></div>
           <a className="team-link" href="/#meet-the-team"><span aria-hidden="true">←</span> Homepage team section</a>
         </header>
         <div className="team-profiles">

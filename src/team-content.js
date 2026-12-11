@@ -1,34 +1,35 @@
 export const team = {
   "name": "TurnaroundSync",
   "title": "Meet the ramp review team.",
-  "intro": "Operations and evidence expertise for reconciling turnaround milestones.",
+  "intro": "The perspectives behind TurnaroundSync’s work on reconciling airport turnaround milestones.",
+  "place": "Vilnius, Lithuania",
   "people": [
     {
-      "id": "hannah-weiss",
-      "name": "Hannah Weiss",
-      "role": "Ramp operations lead",
-      "bio": "Defines how airline, handler and airport milestones should be compared during review.",
-      "image": "/team-portraits/hannah-weiss.webp",
-      "width": 1122,
-      "height": 1402
+      "id": "ruta-stoniene",
+      "name": "Rūta Stonienė",
+      "role": "Ramp Operations Lead",
+      "bio": "Maps how aircraft-turn milestones are recorded and handed off among airline, handling, and airport teams.",
+      "image": "/team-portraits/ruta-stoniene.jpg",
+      "width": 508,
+      "height": 824
     },
     {
-      "id": "khalid-nasser",
-      "name": "Khalid Nasser",
-      "role": "Timeline engineering lead",
-      "bio": "Keeps event assertions, source links and timestamps together in one reviewable timeline.",
-      "image": "/team-portraits/khalid-nasser.webp",
-      "width": 1122,
-      "height": 1402
+      "id": "vytautas-valiunas",
+      "name": "Vytautas Valiūnas",
+      "role": "Timeline Systems Lead",
+      "bio": "Defines how event assertions, source links, and timing discrepancies stay connected in the same record.",
+      "image": "/team-portraits/vytautas-valiunas.jpg",
+      "width": 508,
+      "height": 824
     },
     {
-      "id": "lena-strand",
-      "name": "Lena Strand",
-      "role": "Evidence review lead",
-      "bio": "Designs how a reviewer records a discrepancy and preserves the underlying evidence.",
-      "image": "/team-portraits/lena-strand.webp",
-      "width": 1122,
-      "height": 1402
+      "id": "aiste-raman",
+      "name": "Aistė Raman",
+      "role": "Evidence Design Lead",
+      "bio": "Designs the discrepancy review so a human reviewer can see conflicting observations and document a next step.",
+      "image": "/team-portraits/aiste-raman.jpg",
+      "width": 508,
+      "height": 824
     }
   ]
 };
